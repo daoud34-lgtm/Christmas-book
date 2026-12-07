@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Transparence et liens affiliés — Christmas Book</title>
+  <meta name="description" content="Comment Christmas Book se finance : explication de nos liens affiliés et de notre ligne éditoriale.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="site-title" href="index.html">Christmas <span>Book</span> 🎄</a>
+      <nav>
+        <a href="index.html">Accueil</a>
+        <a href="index.html#selection">Sélection</a>
+        <a href="index.html#guides">Guides</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <article class="article">
+      <h1>Transparence et liens affiliés</h1>
+      <p>Ce site vit de l'affiliation, et nous préférons te le dire clairement.</p>
+
+      <h2>Comment ça marche</h2>
+      <p>Certains liens de ce site sont des <strong>liens affiliés</strong>, principalement vers Amazon. Si tu cliques puis effectues un achat, nous touchons une commission versée par le vendeur. <strong>Tu ne paies jamais un centime de plus</strong> : le prix est identique avec ou sans notre lien.</p>
+
+      <h2>Ce que cela ne change pas</h2>
+      <p>Les sélections sont faites indépendamment des commissions. Un livre médiocre ne figure pas ici parce qu'il rapporte plus, et un excellent ebook à 1 € reste en tête de sélection. Chaque avis exprimé sur ce site est rédigé par un humain, sans contenu généré automatiquement.</p>
+
+      <h2>Identifications légales</h2>
+      <p>Éditeur : <strong>[ton nom / pseudo]</strong>. Hébergement : <strong>[ton hébergeur]</strong>. Amazon et le logo Amazon sont des marques d'Amazon.com, Inc. ou de ses affiliés. En tant que Partenaire Amazon, nous réalisons un bénéfice sur les achats remplissant les conditions requises.</p>
+
+      <h2>Nous contacter</h2>
+      <p>Une question, une correction, un livre à nous suggérer : <strong>[ton email]</strong>.</p>
+    </article>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Christmas Book — <a href="index.html">Accueil</a></p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/books.js"></script>
+  <script src="js/main.js"></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

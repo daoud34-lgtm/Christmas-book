@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Les meilleurs livres de recettes pour les fêtes — Christmas Book</title>
+  <meta name="description" content="Bûches, biscuits de Noël, menus de réveillon : notre sélection de livres et ebooks de recettes pour réussir les fêtes sans stress.">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="site-title" href="../index.html">Christmas <span>Book</span> 🎄</a>
+      <nav>
+        <a href="../index.html">Accueil</a>
+        <a href="../index.html#selection">Sélection</a>
+        <a href="meilleurs-ebooks-noel.html">Lectures</a>
+        <a href="../divulgation-affiliation.html">Transparence</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container">
+    <article class="article">
+      <h1>Les meilleurs livres de recettes pour les fêtes</h1>
+      <p class="affiliate-disclosure" role="note"></p>
+      <p>Le réveillon, ça se prépare. Un bon livre de recettes de Noël évite le menu de dernière minute et les stress de cuisines. Voici ce qu'on privilégie selon ton profil.</p>
+
+      <h2>Pour débuter : les menus complets expliqués pas à pas</h2>
+      <p>Privilégie les livres organisés en <strong>menus complets</strong> (entrée + plat + dessert) avec un planning de préparation. C'est la différence entre cuisiner serein et finir épuisé à minuit. Les ebooks à petit prix couvrent très bien ce besoin.</p>
+
+      <h2>Pour les gourmands : biscuits et bûches</h2>
+      <p>Les biscuits de Noël, c'est l'atelier parfait à faire avec les enfants : simple, rapide, décoratif. Côté bûche, cherche un livre qui explique la génoise et la ganache séparément avant les montages élaborés.</p>
+
+      <h2>Pour impressionner : la cuisine festive</h2>
+      <p>Chapons, foies gras maison, accompagnements originaux : réserve ces livres à l'année où tu as vraiment le temps. Ils demandent de la technique, mais les résultats marquent les esprits.</p>
+
+      <h2>Format papier ou ebook ?</h2>
+      <p>L'ebook est pratique pour chercher une recette sur le téléphone pendant les courses ; le papier reste plus agréable à côté d'un plan de travail fariné. Notre conseil : un ebook généraliste + un papier de pâtisserie de Noël.</p>
+
+      <p><a class="btn" href="#" id="recipes-link">Voir les livres de recettes de Noël sur Amazon</a></p>
+    </article>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Christmas Book — <a href="../divulgation-affiliation.html">Transparence et liens affiliés</a></p>
+    </div>
+  </footer>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/books.js"></script>
+  <script src="../js/main.js"></script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    document.getElementById("recipes-link").href = amazonLink("livre recettes noel");
+  </script>
+</body>
+</html>

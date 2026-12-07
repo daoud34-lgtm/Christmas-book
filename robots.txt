@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://daoud34-lgtm.github.io/christmas-book/sitemap.xml
