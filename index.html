@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Christmas Book — Les meilleurs ebooks de Noël</title>
+  <meta name="description" content="Sélection des meilleurs ebooks de Noël : classiques, livres pour enfants, recettes de fête et contes d'hiver. Avis, notes et bons plans lecture.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="site-title" href="index.html">Christmas <span>Book</span> 🎄</a>
+      <nav>
+        <a href="index.html">Accueil</a>
+        <a href="#selection">Sélection</a>
+        <a href="#guides">Guides</a>
+        <a href="divulgation-affiliation.html">Transparence</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Les meilleurs ebooks de Noël à lire ce décembre</h1>
+      <p>Classiques, histoires pour enfants, recettes de fête et contes d'hiver : une sélection testée et approuvée, mise à jour chaque saison.</p>
+      <span class="countdown" id="countdown">Chargement…</span>
+    </div>
+  </section>
+
+  <section id="selection">
+    <div class="container">
+      <h2>Notre sélection du moment</h2>
+      <p class="affiliate-disclosure" role="note"></p>
+      <div class="books-grid" id="books-grid"></div>
+    </div>
+  </section>
+
+  <section id="guides">
+    <div class="container">
+      <h2>Nos guides de lecture</h2>
+      <ul class="guides-list">
+        <li><a href="guides/meilleurs-ebooks-noel.html">Les 6 meilleurs ebooks de Noël à lire en famille</a><br>Le guide complet : classiques, enfants et nouveautés.</li>
+        <li><a href="guides/livres-recettes-noel.html">Les meilleurs livres de recettes pour les fêtes</a><br>Bûches, biscuits, menus de réveillon : nos coups de cœur cuisine.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Christmas Book — <a href="divulgation-affiliation.html">Transparence et liens affiliés</a></p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/books.js"></script>
+  <script src="js/main.js"></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
