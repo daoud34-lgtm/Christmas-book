@@ -15,7 +15,7 @@ function stars(rating) {
 
 function bookCover(book) {
   if (book.image) {
-    return `<img class="book-cover" src="${book.image}" alt="Couverture : ${book.title}" loading="lazy">`;
+    return `<img class="book-cover" src="${book.image}" alt="Couverture : ${book.title}" loading="lazy" referrerpolicy="no-referrer">`;
   }
   return `<div class="book-cover book-cover-placeholder" aria-hidden="true">📖</div>`;
 }
@@ -38,6 +38,16 @@ function bookCard(book) {
     <p class="book-price">${book.price}</p>
     <a class="btn" href="${amazonLink(book.keywords)}" target="_blank" rel="sponsored nofollow noopener">Voir sur Amazon</a>
   `;
+  const cover = card.querySelector("img.book-cover");
+  if (cover) {
+    cover.addEventListener("error", () => {
+      const placeholder = document.createElement("div");
+      placeholder.className = "book-cover book-cover-placeholder";
+      placeholder.setAttribute("aria-hidden", "true");
+      placeholder.textContent = "📖";
+      cover.replaceWith(placeholder);
+    });
+  }
   return card;
 }
 

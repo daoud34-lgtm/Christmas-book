@@ -3,74 +3,80 @@
  * Ajoute un objet ici : la fiche apparaît automatiquement sur l'accueil
  * et les liens affiliés Amazon sont construits depuis js/config.js.
  *
- * image : chemin de la couverture, ex. "img/chant-de-noel.jpg" (optionnel).
- * Place le fichier image dans le dossier img/ du dépôt.
+ * image : URL de la couverture (optionnel). Si l'image ne charge pas,
+ * un emplacement décoratif s'affiche à la place (voir js/main.js).
  */
 const BOOKS = [
   {
     title: "Un chant de Noël",
-    author: "Charles Dickens",
+    author: "Charles Dickens — Folio",
     category: "Classique",
-    price: "≈ 1 € en ebook",
+    price: "≈ 3 € en poche",
     rating: 5,
-    image: "",
+    image:
+      "https://m.media-amazon.com/images/I/81lisPwJaQL.jpg",
     summary:
-      "Le classique absolu de Noël : l'avare Ebenezer Scrooge est visité par trois esprits qui vont transformer son cœur. Court, puissant, à lire en famille chaque décembre.",
-    keywords: "un chant de noel dickens ebook",
+      "Le classique absolu de Noël : l'avare Ebenezer Scrooge est visité par trois esprits qui vont transformer son cœur. Court, puissant, à relire en famille chaque décembre.",
+    keywords: "un chant de noel dickens folio",
   },
   {
-    title: "Le Grinch qui vola Noël",
-    author: "Dr. Seuss",
+    title: "Comment le Grinch a volé Noël",
+    author: "Dr. Seuss — Pocket Jeunesse",
     category: "Enfants",
-    price: "≈ 6 € en ebook",
+    price: "≈ 6 €",
     rating: 4,
-    image: "",
+    image:
+      "https://images.noosfere.org/couv/p/ppj623-2000.jpg",
     summary:
-      "L'histoire du Grinch, la créature verte qui déteste Noël et décide de le voler aux habitants de Chouville. Parfait pour les 4-8 ans, avec une morale qui fait mouche.",
-    keywords: "le grinch qui vola noel livre",
+      "Le Grinch déteste Noël et décide de voler la fête aux habitants de Chouville. Drôle, rimbaldien des enfants, avec une morale qui fait mouche dès 4 ans.",
+    keywords: "comment le grinch a volé noel dr seuss",
   },
   {
-    title: "La Nuit avant Noël",
-    author: "Clement Clarke Moore",
+    title: "La nuit avant Noël",
+    author: "Clement C. Moore, ill. Sara Gianassi",
     category: "Enfants",
-    price: "≈ 3 € en ebook",
+    price: "≈ 8 €",
     rating: 4,
-    image: "",
+    image:
+      "https://m.media-amazon.com/images/I/81NYApEgI6L.jpg",
     summary:
-      "Le célèbre poème lu la veille de Noël dans des millions de foyers. Une tradition de lecture idéale pour attendre le passage du Père Noël.",
-    keywords: "la nuit avant noel livre enfants",
+      "Le célèbre poème lu la veille de Noël dans des millions de foyers, ici illustré avec douceur par Sara Gianassi. La tradition idéale pour attendre le Père Noël.",
+    keywords: "la nuit avant noel moore gianassi",
   },
   {
-    title: "Meilleures recettes de Noël",
-    author: "Sélection cuisine",
+    title: "Recettes de Noël faciles et délicieuses",
+    author: "Larousse",
     category: "Cuisine",
-    price: "≈ 8 € en ebook",
+    price: "≈ 13 €",
     rating: 4,
-    image: "",
+    image:
+      "https://media.hachette.fr/fit-in/500x500/imgArticle/LAROUSSE/2025/9782036087477-001-X.jpeg",
     summary:
-      "Bûches, biscuits de Noël, menus festifs : les livres de cuisine qui sauvent le réveillon, avec des recettes réalisables même quand on n'est pas chef.",
-    keywords: "livre recettes noel ebook",
+      "60 recettes de fête réalisables sans passer des heures en cuisine : foie gras aux abricots, dinde aux marrons, bûche à la vanille. Le sauveur de réveillons.",
+    keywords: "recettes de noel faciles et delicieuses larousse",
   },
   {
-    title: "Contes d'hiver et de Noël",
-    author: "Andersen, Hoffmann…",
+    title: "Contes",
+    author: "Hans Christian Andersen — Folio Classique",
     category: "Classique",
-    price: "gratuit à ≈ 2 €",
+    price: "≈ 10 € en poche",
     rating: 5,
-    image: "",
+    image:
+      "https://products-images.di-static.com/image/andersen-hans-christian-contes/9782070387861-475x500-1.webp",
     summary:
-      "Une collection de contes scandinaves et européens dédiés à l'hiver et aux fêtes. L'ambiance cocooning parfaite pour les longues soirées de décembre.",
-    keywords: "contes de noel hiver ebook",
+      "La Petite Sirène, Le Sapin, La Petite Marchande d'allumettes… Le recueil de référence des contes d'Andersen, dont plusieurs sont indissociables de l'hiver et des fêtes.",
+    keywords: "contes andersen folio classique",
   },
   {
-    title: "Lettres au Père Noël",
-    author: "Sélection enfants",
+    title: "Lettres du Père Noël",
+    author: "J.R.R. Tolkien — Pocket",
     category: "Enfants",
-    price: "≈ 4 € en ebook",
+    price: "≈ 8 € en poche",
     rating: 5,
-    image: "",
+    image:
+      "https://m.media-amazon.com/images/I/515jA4758uL.jpg",
     summary:
-      "Des livres-jeux et albums pour préparer Noël avec les plus petits : lettres au Père Noël, jeux de recherche, coloriages à imprimer. Idéal calmer l'excitation du réveillon.",
-    keywords: "lettre pere noel livre enfants jeu",
+      "Pendant 20 ans, Tolkien a écrit à ses enfants des lettres signées du Père Noël, illustrées de ses propres dessins. Un trésor tendre et drôle, à lire à voix haute.",
+    keywords: "lettres du père noel tolkien pocket",
   },
 ];
